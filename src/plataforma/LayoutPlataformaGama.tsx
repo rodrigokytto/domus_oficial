@@ -8,6 +8,7 @@ import {
   Landmark,
   Calendar,
   Workflow,
+  Radar,
   LogOut,
   ChevronRight,
   ShieldCheck,
@@ -43,7 +44,8 @@ export type SecaoPlataforma =
   | "consorcios"
   | "compliance"
   | "agenda"
-  | "agentes";
+  | "agentes"
+  | "demanda";
 
 interface Props {
   secaoAtiva: SecaoPlataforma;
@@ -85,6 +87,7 @@ export const LayoutPlataformaGama: React.FC<Props> = ({
     { id: "compliance", label: "Auditoria & COAF", icon: ShieldAlert },
     { id: "agenda", label: "Agenda & Compromissos", icon: Calendar },
     { id: "agentes", label: "Processos & Esteiras", icon: Workflow, badge: "Esteiras" },
+    { id: "demanda", label: "Radar de Demanda", icon: Radar, badge: "Preditivo" },
   ];
 
   // Filtra as opções da barra lateral com base no perfil ativo da conta
