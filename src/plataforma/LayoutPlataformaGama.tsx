@@ -86,7 +86,6 @@ export const LayoutPlataformaGama: React.FC<Props> = ({
     { id: "consorcios", label: "Mesa de Consórcios Domus", icon: Landmark },
     { id: "compliance", label: "Auditoria & COAF", icon: ShieldAlert },
     { id: "agenda", label: "Agenda & Compromissos", icon: Calendar },
-    { id: "agentes", label: "Processos & Esteiras", icon: Workflow, badge: "Esteiras" },
     { id: "demanda", label: "Radar de Demanda", icon: Radar, badge: "Preditivo" },
   ];
 
