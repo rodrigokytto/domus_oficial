@@ -172,9 +172,10 @@ export function secoesPermitidasPorPerfil(perfil: PerfilUsuario): string[] {
         "consorcios",
         "compliance",
         "agenda",
+        "agentes",
       ];
     case "corretor":
-      return ["hoje", "imoveis", "crm", "vistorias", "consorcios", "repasses", "agenda"];
+      return ["hoje", "imoveis", "crm", "vistorias", "consorcios", "repasses", "agenda", "agentes"];
     case "vendedor":
       return ["hoje", "imoveis", "contratos", "repasses", "vistorias"];
     case "cliente":

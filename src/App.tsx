@@ -54,6 +54,7 @@ import { GestaoImoveisGama } from "./plataforma/GestaoImoveisGama";
 import { CrmFunilGama } from "./plataforma/CrmFunilGama";
 import { VistoriaDigitalGama } from "./plataforma/VistoriaDigitalGama";
 import { CentralMinutasGama } from "./plataforma/CentralMinutasGama";
+import { ProcessosAgentesGama } from "./plataforma/ProcessosAgentesGama";
 import { PainelConsorciosSite } from "./plataforma/PainelConsorciosSite";
 import { FinanceiroGama } from "./plataforma/FinanceiroGama";
 import { RepassesComissoesGama } from "./plataforma/RepassesComissoesGama";
@@ -86,6 +87,7 @@ export const App: React.FC = () => {
       if (p.includes("/compliance")) return "compliance";
       if (p.includes("/consorcios")) return "consorcios";
       if (p.includes("/agenda")) return "agenda";
+      if (p.includes("/agentes") || p.includes("/processos")) return "agentes";
     }
     return "hoje";
   });
@@ -140,6 +142,7 @@ export const App: React.FC = () => {
         else if (path.includes("/imoveis")) setSecaoPlataforma("imoveis");
         else if (path.includes("/crm")) setSecaoPlataforma("crm");
         else if (path.includes("/consorcios")) setSecaoPlataforma("consorcios");
+        else if (path.includes("/agentes") || path.includes("/processos")) setSecaoPlataforma("agentes");
         else setSecaoPlataforma("hoje");
       } else {
         setRotaAtual("site");
@@ -249,6 +252,8 @@ export const App: React.FC = () => {
           {secaoPlataforma === "consorcios" && <PainelConsorciosSite />}
 
           {secaoPlataforma === "compliance" && <ComplianceCoafGama />}
+
+          {secaoPlataforma === "agentes" && <ProcessosAgentesGama />}
 
           {secaoPlataforma === "agenda" && (
             <div style={{ background: "#ffffff", borderRadius: "12px", padding: "28px", border: "1px solid #e2e8f0" }}>
